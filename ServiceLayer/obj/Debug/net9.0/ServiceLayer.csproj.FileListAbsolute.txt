@@ -1,0 +1,17 @@
+D:\simple e commerce\simpleE-commerce\ServiceLayer\bin\Debug\net9.0\ServiceLayer.deps.json
+D:\simple e commerce\simpleE-commerce\ServiceLayer\bin\Debug\net9.0\ServiceLayer.dll
+D:\simple e commerce\simpleE-commerce\ServiceLayer\bin\Debug\net9.0\ServiceLayer.pdb
+D:\simple e commerce\simpleE-commerce\ServiceLayer\bin\Debug\net9.0\DataLayer.dll
+D:\simple e commerce\simpleE-commerce\ServiceLayer\bin\Debug\net9.0\RepositoryLayer.dll
+D:\simple e commerce\simpleE-commerce\ServiceLayer\bin\Debug\net9.0\DataLayer.pdb
+D:\simple e commerce\simpleE-commerce\ServiceLayer\bin\Debug\net9.0\RepositoryLayer.pdb
+D:\simple e commerce\simpleE-commerce\ServiceLayer\obj\Debug\net9.0\ServiceLayer.csproj.AssemblyReference.cache
+D:\simple e commerce\simpleE-commerce\ServiceLayer\obj\Debug\net9.0\ServiceLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\simple e commerce\simpleE-commerce\ServiceLayer\obj\Debug\net9.0\ServiceLayer.AssemblyInfoInputs.cache
+D:\simple e commerce\simpleE-commerce\ServiceLayer\obj\Debug\net9.0\ServiceLayer.AssemblyInfo.cs
+D:\simple e commerce\simpleE-commerce\ServiceLayer\obj\Debug\net9.0\ServiceLayer.csproj.CoreCompileInputs.cache
+D:\simple e commerce\simpleE-commerce\ServiceLayer\obj\Debug\net9.0\ServiceL.3037F684.Up2Date
+D:\simple e commerce\simpleE-commerce\ServiceLayer\obj\Debug\net9.0\ServiceLayer.dll
+D:\simple e commerce\simpleE-commerce\ServiceLayer\obj\Debug\net9.0\refint\ServiceLayer.dll
+D:\simple e commerce\simpleE-commerce\ServiceLayer\obj\Debug\net9.0\ServiceLayer.pdb
+D:\simple e commerce\simpleE-commerce\ServiceLayer\obj\Debug\net9.0\ref\ServiceLayer.dll

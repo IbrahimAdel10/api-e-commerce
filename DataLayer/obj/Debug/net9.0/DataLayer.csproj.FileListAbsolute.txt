@@ -1,0 +1,14 @@
+D:\simple e commerce\simpleE-commerce\DataLayer\bin\Debug\net9.0\DataLayer.deps.json
+D:\simple e commerce\simpleE-commerce\DataLayer\bin\Debug\net9.0\DataLayer.runtimeconfig.json
+D:\simple e commerce\simpleE-commerce\DataLayer\bin\Debug\net9.0\DataLayer.dll
+D:\simple e commerce\simpleE-commerce\DataLayer\bin\Debug\net9.0\DataLayer.pdb
+D:\simple e commerce\simpleE-commerce\DataLayer\obj\Debug\net9.0\DataLayer.csproj.AssemblyReference.cache
+D:\simple e commerce\simpleE-commerce\DataLayer\obj\Debug\net9.0\DataLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\simple e commerce\simpleE-commerce\DataLayer\obj\Debug\net9.0\DataLayer.AssemblyInfoInputs.cache
+D:\simple e commerce\simpleE-commerce\DataLayer\obj\Debug\net9.0\DataLayer.AssemblyInfo.cs
+D:\simple e commerce\simpleE-commerce\DataLayer\obj\Debug\net9.0\DataLayer.csproj.CoreCompileInputs.cache
+D:\simple e commerce\simpleE-commerce\DataLayer\obj\Debug\net9.0\DataLayer.dll
+D:\simple e commerce\simpleE-commerce\DataLayer\obj\Debug\net9.0\refint\DataLayer.dll
+D:\simple e commerce\simpleE-commerce\DataLayer\obj\Debug\net9.0\DataLayer.pdb
+D:\simple e commerce\simpleE-commerce\DataLayer\obj\Debug\net9.0\DataLayer.genruntimeconfig.cache
+D:\simple e commerce\simpleE-commerce\DataLayer\obj\Debug\net9.0\ref\DataLayer.dll

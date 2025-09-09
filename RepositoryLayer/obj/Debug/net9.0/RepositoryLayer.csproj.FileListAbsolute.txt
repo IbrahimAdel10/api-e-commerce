@@ -1,0 +1,15 @@
+D:\simple e commerce\simpleE-commerce\RepositoryLayer\bin\Debug\net9.0\RepositoryLayer.deps.json
+D:\simple e commerce\simpleE-commerce\RepositoryLayer\bin\Debug\net9.0\RepositoryLayer.dll
+D:\simple e commerce\simpleE-commerce\RepositoryLayer\bin\Debug\net9.0\RepositoryLayer.pdb
+D:\simple e commerce\simpleE-commerce\RepositoryLayer\bin\Debug\net9.0\DataLayer.dll
+D:\simple e commerce\simpleE-commerce\RepositoryLayer\bin\Debug\net9.0\DataLayer.pdb
+D:\simple e commerce\simpleE-commerce\RepositoryLayer\obj\Debug\net9.0\RepositoryLayer.csproj.AssemblyReference.cache
+D:\simple e commerce\simpleE-commerce\RepositoryLayer\obj\Debug\net9.0\RepositoryLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\simple e commerce\simpleE-commerce\RepositoryLayer\obj\Debug\net9.0\RepositoryLayer.AssemblyInfoInputs.cache
+D:\simple e commerce\simpleE-commerce\RepositoryLayer\obj\Debug\net9.0\RepositoryLayer.AssemblyInfo.cs
+D:\simple e commerce\simpleE-commerce\RepositoryLayer\obj\Debug\net9.0\RepositoryLayer.csproj.CoreCompileInputs.cache
+D:\simple e commerce\simpleE-commerce\RepositoryLayer\obj\Debug\net9.0\Reposito.A0A61804.Up2Date
+D:\simple e commerce\simpleE-commerce\RepositoryLayer\obj\Debug\net9.0\RepositoryLayer.dll
+D:\simple e commerce\simpleE-commerce\RepositoryLayer\obj\Debug\net9.0\refint\RepositoryLayer.dll
+D:\simple e commerce\simpleE-commerce\RepositoryLayer\obj\Debug\net9.0\RepositoryLayer.pdb
+D:\simple e commerce\simpleE-commerce\RepositoryLayer\obj\Debug\net9.0\ref\RepositoryLayer.dll

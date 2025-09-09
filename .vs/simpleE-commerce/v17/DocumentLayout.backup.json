@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\simple e commerce\\simpleE-commerce\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7CDDDDDB-F426-4754-B3C3-AC28414488BD}|simpleE-commerce\\simpleE-commerce.csproj|d:\\simple e commerce\\simplee-commerce\\simplee-commerce\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CDDDDDB-F426-4754-B3C3-AC28414488BD}|simpleE-commerce\\simpleE-commerce.csproj|solutionrelative:simplee-commerce\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D47FDC49-F7A9-470C-9CF1-FDD544BD78EB}|ServiceLayer\\ServiceLayer.csproj|d:\\simple e commerce\\simplee-commerce\\servicelayer\\dtos\\checkoutdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D47FDC49-F7A9-470C-9CF1-FDD544BD78EB}|ServiceLayer\\ServiceLayer.csproj|solutionrelative:servicelayer\\dtos\\checkoutdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D47FDC49-F7A9-470C-9CF1-FDD544BD78EB}|ServiceLayer\\ServiceLayer.csproj|d:\\simple e commerce\\simplee-commerce\\servicelayer\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D47FDC49-F7A9-470C-9CF1-FDD544BD78EB}|ServiceLayer\\ServiceLayer.csproj|solutionrelative:servicelayer\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 182,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "D:\\simple e commerce\\simpleE-commerce\\simpleE-commerce\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "simpleE-commerce\\Controllers\\CartController.cs",
+              "ToolTip": "D:\\simple e commerce\\simpleE-commerce\\simpleE-commerce\\Controllers\\CartController.cs*",
+              "RelativeToolTip": "simpleE-commerce\\Controllers\\CartController.cs*",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAswEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T17:21:13.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CheckoutDTO.cs",
+              "DocumentMoniker": "D:\\simple e commerce\\simpleE-commerce\\ServiceLayer\\DTOs\\CheckoutDTO.cs",
+              "RelativeDocumentMoniker": "ServiceLayer\\DTOs\\CheckoutDTO.cs",
+              "ToolTip": "D:\\simple e commerce\\simpleE-commerce\\ServiceLayer\\DTOs\\CheckoutDTO.cs*",
+              "RelativeToolTip": "ServiceLayer\\DTOs\\CheckoutDTO.cs*",
+              "ViewState": "AgIAAAgAAAAAAAAAAIBBwBEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T17:15:12.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "D:\\simple e commerce\\simpleE-commerce\\ServiceLayer\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "ServiceLayer\\Services\\ProductService.cs",
+              "ToolTip": "D:\\simple e commerce\\simpleE-commerce\\ServiceLayer\\Services\\ProductService.cs",
+              "RelativeToolTip": "ServiceLayer\\Services\\ProductService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAkwAsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T16:16:17.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
